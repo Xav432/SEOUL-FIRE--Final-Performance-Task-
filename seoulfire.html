@@ -1,0 +1,104 @@
+seoulfire.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seoul Fire — Korean Spicy Foods</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <header class="top-header">
+            <div class="brand-section">
+                <h1 class="brand-name">SEOUL FIRE</h1>
+                <p class="brand-tagline">KOREAN SPICY FOODS</p>
+                <p class="slogan">Korean Flavors, Made for You</p>
+            </div>
+        </header>
+        
+        <nav class="nav-bar">
+            <button class="nav-btn active">HOME</button>
+            <button class="nav-btn">FOOD</button>
+            <button class="nav-btn">DRINKS</button>
+            <button class="nav-btn">ORDERS</button>
+            <button class="nav-btn">SALES<br><span>REPORT</span></button>
+            <button class="nav-btn">SETTINGS</button>
+        </nav>
+        <div class="content-wrapper">
+            
+            <main class="menu-section">
+                <div class="menu-header">
+                    <h2>MENU</h2>
+                    <button class="all-categories-btn">All Categories</button>
+                </div>
+                <div class="menu-grid">
+                    
+                    <div class="menu-item" data-name="Tteokbokki" data-price="70">
+                        <img src="Ttaekbokki.jpg" alt="Tteokbokki">
+                        <h3>Tteokbokki</h3>
+                        <p class="price">$70.00</p>
+                        <button class="add-btn">+</button>
+                    </div>
+                    
+                    <div class="menu-item" data-name="Kimchi Jjigae" data-price="75">
+                        <img src="Kimchi.jpg" alt="Kimchi Jjigae">
+                        <h3>Kimchi Jjigae</h3>
+                        <p class="price">$75.00</p>
+                        <button class="add-btn">+</button>
+                    </div>
+                    
+                    <div class="menu-item" data-name="Buldak" data-price="60">
+                        <img src="Buldak.jpg" alt="Buldak">
+                        <h3>Buldak</h3>
+                        <p class="price">$60.00</p>
+                        <button class="add-btn">+</button>
+                    </div>
+                    
+                    <div class="menu-item" data-name="Milkis" data-price="29">
+                        <img src="Milkis.jpg" alt="Milkis">
+                        <h3>Milkis</h3>
+                        <p class="price">$29.00</p>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </main>
+            
+            <aside class="order-section">
+                <div class="order-header">
+                    <h3>YOUR ORDER</h3>
+                    <span class="group-label">Group 4</span>
+                </div>
+                <div id="order-items" class="order-items">
+                    <p class="empty-text">Your cart is empty</p>
+                </div>
+                <div class="korean-text">
+                    감사합니다!
+                    <br>
+                    <small>Your order is on it's way!</small>
+                </div>
+                <div class="totals">
+                    <div class="total-row">
+                        <span>SUBTOTAL</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="total-row">
+                        <span>DISCOUNT</span>
+                        <span>$0.00</span>
+                    </div>
+                    <div class="total-row final">
+                        <span>TOTAL</span>
+                        <span id="total">$0.00</span>
+                    </div>
+                </div>
+                <div class="order-buttons">
+                    <button id="clear-btn" class="clear-btn">CLEAR ORDER</button>
+                    <button id="checkout-btn" class="checkout-btn">CHECK OUT</button>
+                </div>
+            </aside>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
