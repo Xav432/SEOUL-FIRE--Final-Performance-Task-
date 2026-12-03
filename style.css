@@ -16,7 +16,7 @@ body {
     margin: 0 auto;
     background: #fff;
     border-radius: 12px;
-    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    
     overflow: hidden;
 }
 
@@ -129,7 +129,7 @@ body {
 
 .menu-item:hover {
     transform: translateY(-3px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
 }
 
 .menu-item img {
